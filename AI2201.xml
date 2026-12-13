@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="dev4mod" fetch="https://github.com/Dev4Mod/" />
+
+  <!-- Device -->
+  <project path="device/asus/AI2201" name="android_device_asus_AI2201" remote="dev4mod" revision="17.0" />
+  <project path="device/asus/AI2201-kernel" name="android_device_asus_AI2201-kernel" remote="dev4mod" revision="17.0" clone-depth="1" />
+  <project path="vendor/asus/AI2201" name="android_vendor_asus_AI2201" remote="dev4mod" revision="17.0" clone-depth="1" />
+
+  <!-- Google apps -->
+  <project path="vendor/gapps" name="vendor_gapps" remote="dev4mod" revision="cinnamonbun-AI2201" clone-depth="1" />
+
+  <!-- crDroid projects with changes for this device -->
+  <remove-project name="crdroidandroid/android_build_soong" />
+  <project path="build/soong" name="android_build_soong" remote="dev4mod" revision="17.0-AI2201" groups="pdk,tradefed,sysui-studio" />
+
+  <remove-project name="crdroidandroid/android_frameworks_base" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="dev4mod" revision="17.0-AI2201" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+
+  <remove-project name="crdroidandroid/android_packages_apps_GameSpace" />
+  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="dev4mod" revision="17.0-AI2201" />
+</manifest>
